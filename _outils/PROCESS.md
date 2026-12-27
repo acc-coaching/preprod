@@ -34,7 +34,7 @@ reconstruite à chaque promotion à partir de la préprod validée.
 ## Les sources Qualiopi
 
 Les données Qualiopi publiées sur le site viennent du dossier de Christophe
-`OneDrive\Documents\00.ACC\00.Pilotage\Qualiopi-BPF-NDA-EDOF\Qualiopi`, toujours dans
+`OneDrive\Documents\00.ACC\00.Pilotage\Qualiopi-ICF-BPF-NDA-EDOF\Qualiopi` (renommé le 27/12/2026), toujours dans
 la version la plus récente, jamais dans `ZZ.Archives`.
 
 | Donnée publiée | Source |
